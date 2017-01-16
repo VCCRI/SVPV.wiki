@@ -8,7 +8,7 @@
 [[images/window_types.png]]
 
 ## Plot Windows of Different SV types
-### DEL/ DUP/ CNV/ INV
+### DEL / DUP / CNV / INV
 * The default window length is 3 times the length of the SV. This is controlled by the parameter **exp** (with default value of 1 meaning 1 times SV length added to either side). The read depth will be shown for the entirety of this window in all cases.
 * If the length of this window is larger than **bkpt_win x rd_len**, then the SV will be plotted with a **zoom** window rather than a **contiguous** window. 
 * **zoom** windows show the insert mapping distance and alignments stats centred at the breakpoints with window size defined by **bkpt_win x rd_len**.
@@ -17,7 +17,7 @@
 ### INS
 Insertions will are presented using a **contiguous** window of size **bkpt_win x rd_len**.
 
-### TRA/ BND
+### TRA / BND
 Translocations are presented using a **split** window, with each window of size **bkpt_win x rd_len**.
 
 ### Default Values of Relevant Parameters 
