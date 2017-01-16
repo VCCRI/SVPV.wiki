@@ -10,7 +10,7 @@
 ## Plot Windows of Different SV types
 ### DEL/ DUP/ CNV/ INV
 * The default window length is 3 times the length of the SV. This is controlled by the parameter -exp (with default value of 1 meaning 1 times SV length added to either side).
-* If the length of this window is larger than bkpt_exp*rd_len times the read length, then the SV will be plotted with a **zoom* window rather than a ***contiguous* window.
+* If the length of this window is larger than bkpt_exp*rd_len times the read length, then the SV will be plotted with a **zoom** window rather than a **contiguous** window.
 * **zoom** windows show 
 
 ### INS
