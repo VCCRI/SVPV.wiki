@@ -25,6 +25,5 @@ Translocations are presented using a **split** window, with each window of size 
 | Parameter    | Default | Description                                              |
 |--------------|---------|----------------------------------------------------------|
 |**rd_len**    | 100     | The read length of the sequencing platform               |
-|**is_len**    | 500     | The insert length of the library                         |
 |**exp**       | 1       | Expansion around SVs to define the plot window           |
 |**bkpt_win**  | 5       | Number of read lengths to set windows around breakpoints |
