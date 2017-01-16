@@ -1,1 +1,0 @@
-# SVPV Plot Window Sizes

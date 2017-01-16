@@ -1,0 +1,1 @@
+[[images/window_types.png]]
