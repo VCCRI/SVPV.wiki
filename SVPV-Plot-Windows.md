@@ -5,7 +5,7 @@
 
 * **Split** windows display two regions side by side, the same as contiguous.
 
-[[images/window_types_s.png]]
+[[images/window_types.png]]
 
 ## Plot Windows of Different SV types
 ### DEL / DUP / CNV / INV
