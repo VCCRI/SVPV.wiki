@@ -1,24 +1,24 @@
 ## Plot Window Types
-* **Contiguous** windows display a single region. Read depth, insert mapping distance and alignments stats are shown at the same scale.
+* **Continuous** windows display a single region. Read depth, insert mapping distance and alignments stats are shown at the same scale.
 
-* **Zoom** windows also display a single region, however only the depth track is presented for the entire region. Insert mapping distance and alignment stats are shown in zoomed windows around the breakpoints.
+* **Zoom** windows also display a single region, however only the depth track is presented for the entire region. Insert mapping distance and alignment stats are shown in Zoomed windows around the breakpoints.
 
-* **Split** windows display two regions side by side, the same as contiguous.
+* **Split** windows display two regions side by side, the same as Continuous.
 
 [[images/window_types.png]]
 
 ## Plot Windows of Different SV types
 ### DEL / DUP / CNV / INV
 * The default window length is 3 times the length of the SV. This is controlled by the parameter **exp** (with default value of 1 meaning 1 times SV length added to either side). The read depth will be shown for the entirety of this window in all cases.
-* If the length of this window is larger than **bkpt_win x rd_len**, then the SV will be plotted with a **zoom** window rather than a **contiguous** window. 
-* **zoom** windows show the insert mapping distance and alignments stats centred at the breakpoints with window size defined by **bkpt_win x rd_len**.
-* The smallest **contiguous** window size that will be presented is equal to **bkpt_win x rd_len**.
+* If the length of this window is larger than **bkpt_win x rd_len**, then the SV will be plotted with a **Zoom** window rather than a **Continuous** window. 
+* **Zoom** windows show the insert mapping distance and alignments stats centred at the breakpoints with window size defined by **bkpt_win x rd_len**.
+* The smallest **Continuous** window size that will be presented is equal to **bkpt_win x rd_len**.
 
 ### INS
-Insertions will are presented using a **contiguous** window of size **bkpt_win x rd_len**.
+Insertions will are presented using a **Continuous** window of size **bkpt_win x rd_len**.
 
 ### TRA / BND
-Translocations are presented using a **split** window, with each window of size **bkpt_win x rd_len**.
+Translocations are presented using a **Split** window, with each window of size **bkpt_win x rd_len**.
 
 ### Default Values of Relevant Parameters 
 
