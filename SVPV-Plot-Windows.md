@@ -15,7 +15,7 @@
 * The smallest **Continuous** window size that will be presented is equal to **bkpt_win x rd_len**.
 
 ### INS
-Insertions will are presented using a **Continuous** window of size **bkpt_win x rd_len**.
+Insertions are presented using a **Continuous** window of size **bkpt_win x rd_len**.
 
 ### TRA / BND
 Translocations are presented using a **Split** window, with each window of size **bkpt_win x rd_len**.
